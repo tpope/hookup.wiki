@@ -1,1 +1,1 @@
-Welcome to the hookup wiki!
+See the [[ChangeLog]].
